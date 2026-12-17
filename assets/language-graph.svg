@@ -51,7 +51,7 @@
 <text x="860" y="94"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  78.0%
+  76.2%
 </text>
 
 <text x="40" y="143"
@@ -64,14 +64,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="123"
-  width="103.19868419486298" height="24"
+  width="103.17448856894515" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="142"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  12.4%
+  12.1%
 </text>
 
 <text x="40" y="191"
@@ -84,7 +84,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="171"
-  width="34.78274930261535" height="24"
+  width="36.12682641196705" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -96,7 +96,7 @@
 
 <text x="40" y="239"
   fill="#F5F5F5" font-family="Arial" font-size="14">
-  HTML
+  TypeScript
 </text>
 
 
@@ -104,19 +104,19 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="219"
-  width="18.627729521889744" height="24"
+  width="23.651943233701786" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="238"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  2.2%
+  2.8%
 </text>
 
 <text x="40" y="287"
   fill="#F5F5F5" font-family="Arial" font-size="14">
-  Java
+  HTML
 </text>
 
 
@@ -124,7 +124,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="267"
-  width="17.969767432632445" height="24"
+  width="18.814696271423934" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -136,7 +136,7 @@
 
 <text x="40" y="335"
   fill="#F5F5F5" font-family="Arial" font-size="14">
-  TypeScript
+  Java
 </text>
 
 
@@ -144,14 +144,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="315"
-  width="6.405780654172604" height="24"
+  width="18.16978158233299" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="334"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  0.8%
+  2.1%
 </text>
 
 <text x="40" y="383"
@@ -164,7 +164,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="363"
-  width="2.675695301432863" height="24"
+  width="2.675067966665093" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
