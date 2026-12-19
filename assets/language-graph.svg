@@ -51,12 +51,12 @@
 <text x="860" y="94"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  69.9%
+  66.8%
 </text>
 
 <text x="40" y="143"
   fill="#F5F5F5" font-family="Arial" font-size="14">
-  Jupyter Notebook
+  TypeScript
 </text>
 
 
@@ -64,19 +64,19 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="123"
-  width="103.15030428602252" height="24"
+  width="124.08760022554779" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="142"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  11.1%
+  12.7%
 </text>
 
 <text x="40" y="191"
   fill="#F5F5F5" font-family="Arial" font-size="14">
-  TypeScript
+  Jupyter Notebook
 </text>
 
 
@@ -84,14 +84,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="171"
-  width="94.48118677894684" height="24"
+  width="101.62705447963603" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="190"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  10.2%
+  10.4%
 </text>
 
 <text x="40" y="239"
@@ -104,14 +104,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="219"
-  width="42.27209881204706" height="24"
+  width="58.178627433127936" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="238"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  4.5%
+  6.0%
 </text>
 
 <text x="40" y="287"
@@ -124,14 +124,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="267"
-  width="18.97863096673478" height="24"
+  width="18.698368139148755" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="286"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  2.0%
+  1.9%
 </text>
 
 <text x="40" y="335"
@@ -144,14 +144,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="315"
-  width="18.463799799469484" height="24"
+  width="18.19113962978434" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="334"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  2.0%
+  1.9%
 </text>
 
 <text x="40" y="383"
@@ -164,7 +164,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="363"
-  width="2.674440925994086" height="24"
+  width="2.634946698120396" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
