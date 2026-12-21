@@ -84,7 +84,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="171"
-  width="101.62705447963602" height="24"
+  width="101.62705447963603" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -104,7 +104,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="219"
-  width="58.178627433127936" height="24"
+  width="58.17862743312793" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -124,14 +124,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="267"
-  width="18.842129449264057" height="24"
+  width="19.104506539986865" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="286"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  1.9%
+  2.0%
 </text>
 
 <text x="40" y="335"
