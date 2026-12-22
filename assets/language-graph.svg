@@ -51,7 +51,7 @@
 <text x="860" y="94"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  66.7%
+  66.0%
 </text>
 
 <text x="40" y="143"
@@ -64,14 +64,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="123"
-  width="124.08760022554779" height="24"
+  width="130.9062390546835" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="142"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  12.7%
+  13.3%
 </text>
 
 <text x="40" y="191"
@@ -84,14 +84,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="171"
-  width="101.62705447963603" height="24"
+  width="101.43762466447365" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="190"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  10.4%
+  10.3%
 </text>
 
 <text x="40" y="239"
@@ -104,14 +104,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="219"
-  width="58.17862743312793" height="24"
+  width="61.063769705470065" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="238"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  6.0%
+  6.2%
 </text>
 
 <text x="40" y="287"
@@ -124,7 +124,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="267"
-  width="19.104506539986865" height="24"
+  width="19.73058822519913" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -144,7 +144,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="315"
-  width="18.698368139148755" height="24"
+  width="18.66351493555476" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -164,7 +164,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="363"
-  width="2.634946698120396" height="24"
+  width="2.6300352356309693" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
