@@ -51,7 +51,7 @@
 <text x="860" y="94"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  65.9%
+  65.8%
 </text>
 
 <text x="40" y="143"
@@ -104,7 +104,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="219"
-  width="61.06376970547007" height="24"
+  width="61.06376970547008" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
@@ -124,14 +124,14 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="267"
-  width="21.63149474117764" height="24"
+  width="22.328933234836867" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
 <text x="860" y="286"
   fill="#FF69B4" font-family="Arial"
   font-size="14" font-weight="700">
-  2.2%
+  2.3%
 </text>
 
 <text x="40" y="335"
@@ -164,7 +164,7 @@
   rx="6" fill="#171117" stroke="#4A1E3A"/>
 
 <rect x="190" y="363"
-  width="2.6300352356309697" height="24"
+  width="2.6300352356309693" height="24"
   rx="6" fill="#FF69B4" filter="url(#pinkGlow)"/>
 
 
